@@ -1,0 +1,11 @@
+[package]
+name = "user_management_api"
+version = "0.1.0"
+edition = "2018"
+
+[dependencies]
+actix-web = "4.0"
+diesel = { version = "2.0", features = ["postgres"] }
+
+[dev-dependencies]
+dotenv = "0.15"
